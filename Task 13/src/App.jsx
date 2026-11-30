@@ -1,31 +1,33 @@
 
-import HelloWorld from './HelloWorld';
-import './App.css';
+import ProductCard from './ProductCard'
+import './App.css'
 
 function App() {
+  return (
+    <div className="container">
+      <h1>Our Products</h1>
 
-    var name = "Hardik";
-    var age = 18;
-    var a = 10;
-    var b = 20;
+      <div className="products">
+        <ProductCard
+          image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+          title="Headphones"
+          description="High quality wireless headphones."
+        />
 
-    return (
-        <div>
-            <h1>My First React Application</h1>
+        <ProductCard
+          image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+          title="Smart Watch"
+          description="A smart watch with amazing features."
+        />
 
-            <HelloWorld />
-
-            <h2>Dynamic Expressions</h2>
-
-            <p>My name is {name}</p>
-
-            <p>My age is {age}</p>
-
-            <p>Sum is {a + b}</p>
-
-            <p>Multiplication is {a * b}</p>
-        </div>
-    );
+        <ProductCard
+          image="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+          title="Shoes"
+          description="Comfortable shoes for everyday use."
+        />
+      </div>
+    </div>
+  )
 }
 
-export default App;
+export default App
